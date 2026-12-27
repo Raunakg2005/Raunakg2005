@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300"
-     role="img" aria-label="Language mix across 79 public repositories">
-  <title>Language mix — 79 public repos, 36 languages</title>
+     role="img" aria-label="Language mix across 80 public repositories">
+  <title>Language mix — 80 public repos, 36 languages</title>
   <defs>
     <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#161b28"/>
@@ -28,41 +28,41 @@
         stroke="url(#lac)" stroke-opacity="0.4" stroke-width="2"/>
 
   <text x="22" y="34" class="ttl">◈ Language Mix</text>
-  <text x="22" y="56" class="pc">79 public repos · each weighted equally</text>
+  <text x="22" y="56" class="pc">80 public repos · each weighted equally</text>
 
-    <rect x="22.0" y="74" width="152.2" height="16" rx="4" fill="#3178C6">
+    <rect x="22.0" y="74" width="150.3" height="16" rx="4" fill="#3178C6">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.00s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.00s" fill="freeze"/>
     </rect>
-    <rect x="174.2" y="74" width="69.9" height="16" fill="#3572A5">
+    <rect x="172.3" y="74" width="75.1" height="16" fill="#3572A5">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.07s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.07s" fill="freeze"/>
     </rect>
-    <rect x="244.1" y="74" width="61.1" height="16" fill="#F05138">
+    <rect x="247.3" y="74" width="60.3" height="16" fill="#F05138">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.14s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.14s" fill="freeze"/>
     </rect>
-    <rect x="305.2" y="74" width="45.4" height="16" fill="#F1E05A">
+    <rect x="307.6" y="74" width="44.9" height="16" fill="#F1E05A">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.21s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.21s" fill="freeze"/>
     </rect>
-    <rect x="350.6" y="74" width="21.1" height="16" fill="#E34C26">
+    <rect x="352.5" y="74" width="20.9" height="16" fill="#E34C26">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.28s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.28s" fill="freeze"/>
     </rect>
-    <rect x="371.7" y="74" width="18.9" height="16" fill="#178600">
+    <rect x="373.3" y="74" width="18.7" height="16" fill="#178600">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.35s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.35s" fill="freeze"/>
     </rect>
-    <rect x="390.7" y="74" width="12.8" height="16" fill="#563D7C">
+    <rect x="392.0" y="74" width="12.7" height="16" fill="#563D7C">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.42s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.42s" fill="freeze"/>
     </rect>
-    <rect x="403.5" y="74" width="10.5" height="16" fill="#222C37">
+    <rect x="404.7" y="74" width="10.4" height="16" fill="#222C37">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.49s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.49s" fill="freeze"/>
     </rect>
-    <rect x="414.0" y="74" width="84.0" height="16" rx="4" fill="#8B949E">
+    <rect x="415.0" y="74" width="83.0" height="16" rx="4" fill="#8B949E">
       <animate attributeName="height" values="0;16" dur="0.7s" begin="0.56s" fill="freeze"/>
       <animate attributeName="y" values="90;74" dur="0.7s" begin="0.56s" fill="freeze"/>
     </rect>
@@ -71,25 +71,25 @@
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.25s" fill="freeze"/>
       <circle cx="27" cy="120" r="5.5" fill="#3178C6"/>
       <text x="40" y="124" class="lg">TypeScript</text>
-      <text x="240" y="124" class="pc" text-anchor="end">32.0%</text>
+      <text x="240" y="124" class="pc" text-anchor="end">31.6%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.31s" fill="freeze"/>
       <circle cx="277" cy="120" r="5.5" fill="#3572A5"/>
       <text x="290" y="124" class="lg">Python</text>
-      <text x="490" y="124" class="pc" text-anchor="end">14.7%</text>
+      <text x="490" y="124" class="pc" text-anchor="end">15.8%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.37s" fill="freeze"/>
       <circle cx="27" cy="146" r="5.5" fill="#F05138"/>
       <text x="40" y="150" class="lg">Swift</text>
-      <text x="240" y="150" class="pc" text-anchor="end">12.8%</text>
+      <text x="240" y="150" class="pc" text-anchor="end">12.7%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.43s" fill="freeze"/>
       <circle cx="277" cy="146" r="5.5" fill="#F1E05A"/>
       <text x="290" y="150" class="lg">JavaScript</text>
-      <text x="490" y="150" class="pc" text-anchor="end">9.5%</text>
+      <text x="490" y="150" class="pc" text-anchor="end">9.4%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.49s" fill="freeze"/>
@@ -101,7 +101,7 @@
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.55s" fill="freeze"/>
       <circle cx="277" cy="172" r="5.5" fill="#178600"/>
       <text x="290" y="176" class="lg">C#</text>
-      <text x="490" y="176" class="pc" text-anchor="end">4.0%</text>
+      <text x="490" y="176" class="pc" text-anchor="end">3.9%</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.61s" fill="freeze"/>
@@ -119,12 +119,12 @@
       <animate attributeName="opacity" values="0;1" dur="0.45s" begin="0.73s" fill="freeze"/>
       <circle cx="27" cy="224" r="5.5" fill="#8B949E"/>
       <text x="40" y="228" class="lg">Other</text>
-      <text x="240" y="228" class="pc" text-anchor="end">17.7%</text>
+      <text x="240" y="228" class="pc" text-anchor="end">17.4%</text>
     </g>
 
   <line x1="22" y1="236" x2="498" y2="236" stroke="#30363D" stroke-width="1"/>
   <g>
-    <text x="60"  y="266" class="kv" text-anchor="middle">79</text>
+    <text x="60"  y="266" class="kv" text-anchor="middle">80</text>
     <text x="60"  y="282" class="kl" text-anchor="middle">REPOS</text>
     <text x="200" y="266" class="kv" text-anchor="middle">36</text>
     <text x="200" y="282" class="kl" text-anchor="middle">LANGUAGES</text>
